@@ -1,1 +1,2 @@
-Welcome to the instamojo-csharp wiki!
+#Installation
+[[Setting up C# environment on Mac OSX]]
